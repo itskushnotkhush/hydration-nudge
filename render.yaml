@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hydration-nudge
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
